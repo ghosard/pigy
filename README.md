@@ -16,7 +16,7 @@ Requires Node.js `>= 22.0.0` and `pi` (`@earendil-works/pi-coding-agent`).
 Install from npm:
 
 ```bash
-pi install npm:pigy
+pi install npm:@ghosard/pigy
 ```
 
 Or install directly from GitHub:

@@ -1,6 +1,9 @@
 {
-  "name": "pigy",
+  "name": "@ghosard/pigy",
   "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "pi extensions for cross-provider shared-board multi-agent swarms (4-tab TUI, pixel bee sprites, above-editor live strip, git worktree isolation) and configurable progress reminders",
   "license": "MIT",
   "author": "ghosard",

@@ -14,7 +14,7 @@
 从 npm 安装：
 
 ```bash
-pi install npm:pigy
+pi install npm:@ghosard/pigy
 ```
 
 或从 GitHub 安装：
