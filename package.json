@@ -1,0 +1,52 @@
+{
+  "name": "pigy",
+  "version": "0.1.0",
+  "description": "pi extensions for cross-provider shared-board multi-agent swarms (4-tab TUI, pixel bee sprites, above-editor live strip, git worktree isolation) and configurable progress reminders",
+  "license": "MIT",
+  "author": "ghosard",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ghosard/pigy.git"
+  },
+  "homepage": "https://github.com/ghosard/pigy#readme",
+  "bugs": {
+    "url": "https://github.com/ghosard/pigy/issues"
+  },
+  "type": "module",
+  "files": [
+    "extensions",
+    "skills",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "swarm",
+    "multi-agent",
+    "gemini",
+    "progress-reminder"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/swarm/index.ts",
+      "./extensions/progress-reminder/index.ts"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
